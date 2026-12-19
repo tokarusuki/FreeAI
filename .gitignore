@@ -1,0 +1,128 @@
+
+# ========================================
+# FreeAI - Git Ignore
+# ========================================
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.npm/
+.pnpm-store/
+
+# Frontend builds
+dist/
+build/
+.next/
+.vite/
+.turbo/
+coverage/
+
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Tauri
+src-tauri/target/
+src-tauri/gen/schemas/
+src-tauri/.tauri/
+
+# llama.cpp build artifacts
+llama.cpp/build/
+llama.cpp/build-*/
+llama.cpp/bin/
+llama.cpp/lib/
+llama.cpp/*.dll
+llama.cpp/*.lib
+llama.cpp/*.so
+llama.cpp/*.dylib
+llama.cpp/*.exe
+
+# AI models
+*.gguf
+*.ggml
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.model
+models/downloads/
+models/cache/
+models/installed/
+
+# Model temporary downloads
+*.part
+*.partial
+*.download
+
+# Databases and user data
+*.db
+*.sqlite
+*.sqlite3
+data/
+userdata/
+user-data/
+conversations/
+history/
+
+# Logs
+*.log
+logs/
+
+# IDEs and editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+tmp/
+temp/
+.cache/
+.cache-*/
+*.tmp
+*.bak
+*.old
+
+# Testing
+playwright-report/
+test-results/
+.nyc_output/
+
+# Python (if auxiliary scripts are added)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Packaging
+release/
+artifacts/
+*.msi
+*.exe
+*.msix
+*.appx
+*.zip
+
+# OpenCode local data
+.opencode/local/
